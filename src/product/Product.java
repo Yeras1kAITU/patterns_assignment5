@@ -1,4 +1,6 @@
 package product;
 
-public class Product {
+public interface Product {
+    double getPrice();
+    String getDescription();
 }
